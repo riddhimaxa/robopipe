@@ -1,0 +1,62 @@
+{
+  "clean (no faults)": {
+    "episodes": 300,
+    "success_mean": 0.924,
+    "success_std": 0.02059126028197398,
+    "per_seed": [
+      0.91,
+      0.9,
+      0.93,
+      0.92,
+      0.96
+    ],
+    "pooled_ci95": [
+      0.8974030342199025,
+      0.9441312892658914
+    ],
+    "median_final_error_cm": 0.7217911713519006
+  },
+  "corrupted (30% faulty, unfiltered)": {
+    "episodes": 300,
+    "success_mean": 0.05600000000000001,
+    "success_std": 0.03440930106817051,
+    "per_seed": [
+      0.03,
+      0.01,
+      0.05,
+      0.09,
+      0.1
+    ],
+    "pooled_ci95": [
+      0.03902536261505807,
+      0.07974529864038413
+    ],
+    "median_final_error_cm": 5.006835682281683
+  },
+  "corrupted + validator filter": {
+    "episodes": 210,
+    "success_mean": 0.8960000000000001,
+    "success_std": 0.02870540018881464,
+    "per_seed": [
+      0.87,
+      0.91,
+      0.9,
+      0.86,
+      0.94
+    ],
+    "pooled_ci95": [
+      0.8661551236448682,
+      0.9198061784786563
+    ],
+    "median_final_error_cm": 0.9203665736699916
+  },
+  "_scripted_expert": {
+    "success": 0.98,
+    "median_final_error_cm": 0.23484677953905764
+  },
+  "_validator_on_training_corruption": {
+    "corrupted": 90,
+    "caught": 90,
+    "false_positives": 0
+  }
+}

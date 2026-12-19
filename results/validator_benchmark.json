@@ -1,0 +1,50 @@
+[
+  {
+    "fault": "(none: clean episodes)",
+    "n": 100,
+    "flagged": 0,
+    "correct_code": null
+  },
+  {
+    "fault": "nan_values",
+    "n": 100,
+    "flagged": 100,
+    "correct_code": 100
+  },
+  {
+    "fault": "frame_drop",
+    "n": 100,
+    "flagged": 100,
+    "correct_code": 100
+  },
+  {
+    "fault": "fps_mismatch",
+    "n": 100,
+    "flagged": 100,
+    "correct_code": 100
+  },
+  {
+    "fault": "duplicate_timestamps",
+    "n": 100,
+    "flagged": 100,
+    "correct_code": 100
+  },
+  {
+    "fault": "degree_units",
+    "n": 100,
+    "flagged": 100,
+    "correct_code": 100
+  },
+  {
+    "fault": "quat_order",
+    "n": 100,
+    "flagged": 100,
+    "correct_code": 100
+  },
+  {
+    "fault": "joint_spike",
+    "n": 100,
+    "flagged": 100,
+    "correct_code": 100
+  }
+]
