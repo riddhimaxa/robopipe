@@ -14,7 +14,7 @@
       0.8974030342199025,
       0.9441312892658914
     ],
-    "median_final_error_cm": 0.7217911713519006
+    "median_final_error_cm": 0.7217911712405229
   },
   "corrupted (30% faulty, unfiltered)": {
     "episodes": 300,
@@ -31,7 +31,7 @@
       0.03902536261505807,
       0.07974529864038413
     ],
-    "median_final_error_cm": 5.006835682281683
+    "median_final_error_cm": 5.006835682283974
   },
   "corrupted + validator filter": {
     "episodes": 210,
@@ -48,11 +48,11 @@
       0.8661551236448682,
       0.9198061784786563
     ],
-    "median_final_error_cm": 0.9203665736699916
+    "median_final_error_cm": 0.9203665750681322
   },
   "_scripted_expert": {
     "success": 0.98,
-    "median_final_error_cm": 0.23484677953905764
+    "median_final_error_cm": 0.2348467795390579
   },
   "_validator_on_training_corruption": {
     "corrupted": 90,

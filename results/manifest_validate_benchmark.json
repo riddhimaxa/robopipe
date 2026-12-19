@@ -1,10 +1,10 @@
 {
   "script": "validate_benchmark",
-  "git_commit": "no-git",
-  "numpy": "2.5.4",
+  "git_commit": "dbc652072c07d0a9ffe4c84a414058b7e4b3d958",
+  "numpy": "2.3.5",
   "mujoco": "4.2.0",
-  "pandas": "3.0.6",
-  "python": "3.12.3",
+  "pandas": "2.3.3",
+  "python": "3.13.9",
   "config": {
     "control_hz": 20,
     "episode_steps": 80,

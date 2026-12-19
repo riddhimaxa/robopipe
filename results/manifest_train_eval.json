@@ -1,10 +1,10 @@
 {
   "script": "train_eval",
-  "git_commit": "no-git",
-  "numpy": "2.5.4",
+  "git_commit": "dbc652072c07d0a9ffe4c84a414058b7e4b3d958",
+  "numpy": "2.3.5",
   "mujoco": "4.2.0",
-  "pandas": "3.0.6",
-  "python": "3.12.3",
+  "pandas": "2.3.3",
+  "python": "3.13.9",
   "config": {
     "control_hz": 20,
     "episode_steps": 80,
@@ -32,5 +32,5 @@
       "corruption": 3000
     }
   },
-  "train_sha256": "1437fb74d944a6ac773d37596a70c0c6c41a69c98a28d5d7c7a52b7a57be7483"
+  "train_sha256": "3a19d598cc33192835ed248798acd91d76bc62ffb55916fe796fdea0d5c06fb4"
 }
